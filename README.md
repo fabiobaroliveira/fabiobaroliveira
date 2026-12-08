@@ -41,9 +41,9 @@ Análise exploratória de dados públicos de frota (dezembro de 2024), com mais 
 [Repositório](https://github.com/fabiobaroliveira/analise_exploratoria_de_dados)
 
 ### Python Automotive Group
-Aplicação em Streamlit com dashboards de seminovos, acessórios e oficina mecânica, usando dados fictícios.
+Aplicação em Streamlit com quatro dashboards (seminovos, acessórios, oficina e locadora), cada um partindo de uma pergunta de negócio. Dados fictícios gerados no código, com testes.
 
-`Python` `Streamlit` `Plotly`
+`Python` `pandas` `Streamlit` `Altair`
 
 [Repositório](https://github.com/fabiobaroliveira/python_automotive_group) | [Aplicação](https://pythonautomotivegroup.streamlit.app/)
 
